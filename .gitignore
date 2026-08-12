@@ -9,6 +9,9 @@ __pycache__/
 # Node (integration tests use onnxruntime-web; installed outside docs/)
 node_modules/
 
+# Gradio runtime artifacts
+.gradio/
+
 # Raw Tatoeba dumps — multi-GB when extracted, re-downloadable from
 # https://downloads.tatoeba.org/exports/{sentences,links}.tar.bz2
 data/raw/sentences.tar.bz2

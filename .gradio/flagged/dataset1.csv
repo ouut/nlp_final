@@ -1,0 +1,15 @@
+English,翻译结果（含第三方回译对照）,timestamp
+He doesn't know what to do.,"【模型翻译 (我们的 Transformer)】
+他不知道该怎么做。
+
+【第三方回译 (Google / MyMemory)】
+He didn't know what to do.
+
+(188 ms, beam=4)",2026-08-12 16:22:11.814797
+He doesn't know what to do.,"【模型翻译 (我们的 Transformer)】
+他不知道该怎么做。
+
+【第三方回译 (Google / MyMemory)】
+He didn't know what to do.
+
+(188 ms, beam=4)",2026-08-12 16:22:13.913269

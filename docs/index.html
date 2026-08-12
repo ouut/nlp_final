@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EN → ZH Neural Machine Translation</title>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/ort.min.js"></script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #666;
+    --border: #ddd;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111318;
+      --card: #1a1d24;
+      --text: #e8e8e8;
+      --muted: #9aa0a8;
+      --border: #33383f;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  label { display: block; font-weight: 600; margin: 0 0 6px; }
+  textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px;
+    font: inherit;
+    color: var(--text);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    resize: vertical;
+  }
+  textarea:focus { outline: 2px solid var(--accent); }
+  button {
+    width: 100%;
+    margin: 12px 0 20px;
+    padding: 14px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  button:hover { background: var(--accent-hover); }
+  button:disabled { opacity: 0.5; cursor: wait; }
+  .output {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    white-space: pre-wrap;
+    min-height: 120px;
+    display: none;
+  }
+  .output.show { display: block; }
+  .output .zh { font-size: 1.3rem; font-weight: 600; }
+  .output .meta { color: var(--muted); font-size: 0.85rem; }
+  .status { color: var(--muted); font-size: 0.9rem; min-height: 1.4em; margin-bottom: 10px; }
+  .progress {
+    height: 8px;
+    background: var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+  .progress .fill {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    border-radius: 4px;
+    transition: width 0.15s ease;
+  }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+  .examples button {
+    width: auto; margin: 0; padding: 8px 14px;
+    font-weight: 500; font-size: 0.9rem;
+    background: transparent; color: var(--accent);
+    border: 1px solid var(--accent);
+  }
+  .examples button:hover { background: rgba(59, 130, 246, 0.1); }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>EN → ZH Neural Machine Translation</h1>
+  <p class="sub">
+    A Transformer (encoder–decoder) trained from scratch on the Tatoeba corpus,
+    running entirely in your browser via ONNX + WebAssembly.
+    NLP Final Project — AIG230NAA.
+  </p>
+
+  <p class="status" id="status">Loading model (~38 MB)…</p>
+  <div class="progress" id="progressWrap" role="progressbar"
+       aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="fill" id="progressFill"></div>
+  </div>
+
+  <label for="source">English</label>
+  <textarea id="source" placeholder="Type an English sentence…"></textarea>
+
+  <button id="translate" disabled>Translate</button>
+
+  <div class="output" id="output"></div>
+
+  <div class="examples">
+    <button data-en="I like to read books.">I like to read books.</button>
+    <button data-en="The weather is nice today.">The weather is nice today.</button>
+    <button data-en="He doesn't know what to do.">He doesn't know what to do.</button>
+    <button data-en="What is your name?">What is your name?</button>
+  </div>
+
+  <footer>
+    Model: 3-layer Transformer, 10.5M parameters, beam search (width 4).
+    Back-translation shown for comparison via a free third-party service.
+    <a href="https://github.com" target="_blank" rel="noopener">Source on GitHub</a>.
+  </footer>
+</main>
+
+<script type="module">
+import { createTranslator, backTranslate } from "./translate.js";
+
+const statusEl = document.getElementById("status");
+const sourceEl = document.getElementById("source");
+const buttonEl = document.getElementById("translate");
+const outputEl = document.getElementById("output");
+const progressWrapEl = document.getElementById("progressWrap");
+const progressFillEl = document.getElementById("progressFill");
+
+ort.env.wasm.wasmPaths =
+  "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/";
+
+// Fallback sizes when Content-Length is unavailable (e.g. file:// servers).
+// Kept in sync with src/export_onnx.py output.
+const MODEL_SIZES = {
+  "./onnx/encoder.onnx": 21896474,
+  "./onnx/decoder.onnx": 16569797,
+};
+
+async function createSession(bytes) {
+  const providers = (typeof navigator !== "undefined" && navigator.gpu)
+    ? ["webgpu", "wasm"] : ["wasm"];
+  try {
+    return await ort.InferenceSession.create(bytes, { executionProviders: providers });
+  } catch (e) {
+    // WebGPU may be unsupported; fall back to the WASM backend.
+    if (providers[0] === "webgpu") {
+      return await ort.InferenceSession.create(bytes, { executionProviders: ["wasm"] });
+    }
+    throw e;
+  }
+}
+
+// Download a model with a live progress callback; returns bytes for
+// InferenceSession.create (onnxruntime's own fetch exposes no progress).
+async function fetchWithProgress(url, onProgress) {
+  const resp = await fetch(url);
+  const total = Number(resp.headers.get("content-length")) || MODEL_SIZES[url] || 0;
+  const reader = resp.body.getReader();
+  const chunks = [];
+  let received = 0;
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    received += value.length;
+    onProgress(received, total);
+  }
+  const buf = new Uint8Array(received);
+  let off = 0;
+  for (const c of chunks) { buf.set(c, off); off += c.length; }
+  return buf;
+}
+
+async function init() {
+  const modelFiles = [
+    "./onnx/encoder.onnx",
+    "./onnx/decoder.onnx",
+  ];
+  const totalBytes = MODEL_SIZES[modelFiles[0]] + MODEL_SIZES[modelFiles[1]];
+  const received = { bytes: 0 };
+
+  const updateBar = () => {
+    const pct = Math.min(100, Math.round((received.bytes / totalBytes) * 100));
+    progressFillEl.style.width = pct + "%";
+    progressWrapEl.setAttribute("aria-valuenow", String(pct));
+    statusEl.textContent = `Downloading model… ${pct}%`;
+  };
+  updateBar();
+
+  // Download both models with live progress, then build the sessions.
+  const encBytes = await fetchWithProgress(modelFiles[0], (n) => {
+    received.bytes = n;
+    updateBar();
+  });
+  const decBytes = await fetchWithProgress(modelFiles[1], (n) => {
+    received.bytes = MODEL_SIZES[modelFiles[0]] + n;
+    updateBar();
+  });
+  received.bytes = totalBytes;
+  updateBar();
+
+  statusEl.textContent = "Initializing WebAssembly runtime…";
+  const [enc, dec, tokJson, charsJson] = await Promise.all([
+    createSession(encBytes),
+    createSession(decBytes),
+    fetch("./assets/tokenizer.json").then((r) => r.json()),
+    fetch("./assets/zh_chars.json").then((r) => r.json()),
+  ]);
+  const translator = createTranslator(ort, {
+    vocab: tokJson.vocab,
+    merges: tokJson.merges,
+    zhChars: charsJson,
+  });
+  progressWrapEl.style.display = "none";
+  statusEl.textContent = "Model loaded.";
+  buttonEl.disabled = false;
+  return { enc, dec, translator };
+}
+
+let sessions = null;
+init().then((s) => { sessions = s; });
+
+async function run() {
+  const text = sourceEl.value.trim();
+  if (!text || !sessions) return;
+  buttonEl.disabled = true;
+  outputEl.classList.remove("show");
+  statusEl.textContent = "Translating…";
+
+  const t0 = performance.now();
+  const ids = sessions.translator.bpeEncode(text);
+  if (ids.length === 0) {
+    statusEl.textContent = "Please enter an English sentence.";
+    buttonEl.disabled = false;
+    return;
+  }
+  const zh = await sessions.translator.beamSearch(sessions.enc, sessions.dec, ids);
+  const ms = Math.round(performance.now() - t0);
+
+  outputEl.innerHTML = "";
+  const zhEl = document.createElement("div");
+  zhEl.className = "zh";
+  zhEl.textContent = zh;
+  const backEl = document.createElement("div");
+  backEl.textContent = "Back-translation: …";
+  const metaEl = document.createElement("div");
+  metaEl.className = "meta";
+  metaEl.textContent = `beam search, ${ms} ms`;
+  outputEl.append(zhEl, backEl, metaEl);
+  outputEl.classList.add("show");
+  statusEl.textContent = "";
+
+  backTranslate(zh).then((back) => {
+    backEl.textContent = `Back-translation (Google / MyMemory): ${back}`;
+  });
+
+  buttonEl.disabled = false;
+}
+
+buttonEl.addEventListener("click", run);
+sourceEl.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) run();
+});
+document.querySelectorAll(".examples button").forEach((b) => {
+  b.addEventListener("click", () => {
+    sourceEl.value = b.dataset.en;
+    run();
+  });
+});
+</script>
+</body>
+</html>

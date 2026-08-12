@@ -1,0 +1,301 @@
+src	ref	hyp	chrf	category	src_len	ref_len	hyp_len	len_ratio	repetition	untranslated
+should we order the steamed perch or the beef with oyster sauce?	叫个清蒸鲈鱼好呢，还是蚝油牛肉好？	我们应该搭配精通、吃礼物或者以搭配面吗？	0.9469696969696968	semantic / word order	12	17	20	1.1764705882352942	2	False
+i use yan garments as my plain robe, and turn liqiu into ruins.	以兖衣为褋兮，以黎邱为墟。	我用Fantersttirantikory表示，变成严厉。	2.05761316872428	untranslated words	13	13	29	2.230769230769231	2	True
+at juancheng, dong'e, and fan counties, thanks to the strategic planning of xun yu and cheng yu, the locations were connected, and the cities were defended to the death.	其鄄城、东阿、范县三处，赖荀彧、程昱二人设计相连，死守城郭。	胡安把东西号都号成，从传统规模杀害的丝线部落到风平衡，然后传染到航行。	2.1505376344086025	long sentence	29	30	35	1.1666666666666667	1	False
+then they displayed all the book titles publicly and banned their sale forever.	然后又把各书名揭示通衢，永远禁止贩卖。	那时他们显示了所有的公共场合禁都关门。	2.631578947368421	semantic / word order	13	19	19	1.0	1	False
+metals contract when they cool.	金属冷却的时候会收缩。	他们往酷时遇到了合同。	3.03030303030303	semantic / word order	5	11	11	1.0	1	False
+"londoners call the subway ""the tube."""	伦敦人把捷运叫做「The Tube」	伦敦将地铁踢出“地铁。”	3.1945083601779416	semantic / word order	6	17	12	0.7058823529411765	2	False
+that’s why i keep losing.	所以我才会一直输。	这就是我要丢。	3.875968992248062	semantic / word order	5	9	7	0.7777777777777778	1	False
+marg adjusted her desk.	玛格摆正书桌。	Marg和她收到了桌子。	4.166666666666666	untranslated words	4	7	12	1.7142857142857142	1	True
+james cameron personally did the official promotion!	卡神亲自官宣！	詹姆斯真是依赖性的官员！	4.166666666666666	semantic / word order	7	7	12	1.7142857142857142	1	False
+this job still has to be done by me. no one else can handle it.	这活儿还得俺来弄，别人可不行。	这份工作还必须被我做完。没有人能做到。	4.219409282700422	long sentence	15	15	19	1.2666666666666666	1	False
+it still costs energy to chop it off.	还要花能量砍掉。	现在还差不快。	4.273504273504273	semantic / word order	8	8	7	0.875	1	False
+when traveling to hsinchu, you must not miss the beautiful campuses of national tsing hua university and national chiao tung university.	去新竹旅游，不可错过清大、交大校园的美景。	当进国时，你要错过国度时，你不能适合国国国国国人。	4.623919460257221	repetition	21	21	25	1.1904761904761905	4	False
+now is the critical moment. please stop being so stubborn and inflexible, completely unable to adapt flexibility.	现在正是关键的时候了，请不要还那么死脑筋，丝毫不知权变。	现在是危险的,请即使用到光线，麻烦您无法适应对方式。	4.85362023517975	long sentence	17	28	26	0.9285714285714286	1	False
+i felt her gaze from behind.	背后感受到她的目光。	我感觉她正下高白。	5.1020408163265305	semantic / word order	6	10	9	0.9	1	False
+is it believable?	可信吗？	它是不是幸运的？	5.208333333333334	semantic / word order	3	4	8	2.0	1	False
+i shiver just thinking about snakes.	一想到蛇就发颤。	我刚发抖。	5.405405405405406	semantic / word order	6	8	5	0.625	1	False
+i like how what the car? combines racing with fun puzzle gameplay and exploration.	我喜欢《WHAT THE CAR?》将赛车与有趣的益智游戏和探索相结合。	我喜欢怎么样的车赛跑著，比赛跑著解决。	5.44942980863659	semantic / word order	14	34	19	0.5588235294117647	2	False
+tsung-han was recently transferred to the kaohsiung branch, and i heard the benefits are pretty good.	宗翰最近被调去高雄分公司，听说待遇不错。	Sacy最近换了红色的单词，听到树枝上，我听到了好处。	5.52810789157431	untranslated words	16	20	27	1.35	2	True
+guards! slap that vile woman's face!	来人，给我掌这贱女人嘴巴！	留神！让女人的脸。	5.58665008291874	semantic / word order	6	13	9	0.6923076923076923	1	False
+stretching is an important part of exercise that should not be ignored before and after workouts.	拉伸是运动前后不可忽略的重要环节。	阿里到了一部分的运动，不应该无视的方面。	5.738877227641273	long sentence	16	17	20	1.1764705882352942	1	False
+are you afraid of nights with thunder and lightning?	妳怕不怕雷电交加的夜晚？	你害怕闪电，雷击吗？	5.74712643678161	semantic / word order	9	12	10	0.8333333333333334	1	False
+housing prices in hsinchu city have risen sharply due to the concentration of the tech industry.	新竹市区的房价因为科技产业聚集而水涨船高。	住在物价上的新建美洲大幅增长，因为专业专业保持生活。	6.0966925146383915	long sentence	16	21	26	1.2380952380952381	2	False
+this braised pork is still too watery. cook it for another ten minutes to thicken the sauce, so the flavor sticks to the meat.	这卤肉还是太稀了，再煮十分钟，让汤汁浓稠一些，这样味道才能更好地留在肉上。	这些牛肉组织太过，用另一分钟的速度，以及用来做一点的味道油味道的味道歉。	6.365881379689567	repetition	24	37	36	0.972972972972973	3	False
+how sweet of you, babe.	好贴心啊，宝宝。	你好甜，坐著。	6.41025641025641	semantic / word order	5	8	7	0.875	1	False
+at dusk, the sky glows with a purple light.	傍晚时分，天空泛著紫色的光。	降临时亮,天空很低。	6.416759663183525	semantic / word order	9	14	10	0.7142857142857143	1	False
+we raced against our deskmate to see who could memorize the text faster, and i lost.	我们和同桌比赛看谁背书快，结果我输了。	我们抓紧反了我们的桌子，然后一口跑了手，我失去了后理智。	6.450770361185737	long sentence	16	19	28	1.4736842105263157	2	False
+the emergence of a third gender has added legal and administrative complications, creating unnecessary burdens.	第三性别的出现增加了法律和行政上的麻烦，徒增无谓的负担。	新年，由第三个性别是合法的理性，公司的创造成商量，创造成真理。	6.452486847763744	long sentence	15	28	31	1.1071428571428572	2	False
+in literary works, night-blooming jasmine is often used to symbolize longing and tenderness.	文学作品中常用夜来香来象征思念与柔情。	在文学家工作，孩子们常常用我的创作，西欧如同安排的追求。	6.491271006689509	semantic / word order	13	19	28	1.4736842105263157	2	False
+hsinchu's meatballs and rice noodles are very famous, attracting many tourists to taste them.	新竹的贡丸和米粉非常有名，吸引不少游客品尝。	Lenn是由美国的肉肉加面，这个面对游客很有名的味觉。	6.587631457416274	untranslated words	14	22	27	1.2272727272727273	1	True
+he doesn't have the indifference typical of people from big cities.	在他身上没有大城市人的那种冷漠。	他并不在算的人工作上。	6.666666666666667	semantic / word order	11	16	11	0.6875	1	False
+he doesn't even dare to reply to a harsh word. he's such a coward.	他连一句重话都不敢回，真是个窝囊废。	他甚至不敢简直回复整个字的警察。	6.685841154506006	semantic / word order	14	18	16	0.8888888888888888	1	False
+the most effective way to kill time, of course, is chatting, bragging, and having wild conversations.	消磨时间的最有效办法当然还是聊天吹牛侃大山。	大部分有效的交易，在聊天，心，与野生酱进进。	6.89033189033189	long sentence	16	22	22	1.0	1	False
+"you can withdraw money from atms that have the ""unionpay"" logo."	你可以到有“银联”标志的ATM机里去取钱。	你们可以从那那时取取消了钱。	6.894259120078626	semantic / word order	11	21	14	0.6666666666666666	1	False
+tanina fell down.	塔尼娜摔倒了。	Tania跌下来了。	6.9119634133665935	untranslated words	3	7	10	1.4285714285714286	1	True
+the governor's recent scandal was a blight on her otherwise pristine track record.	州长最近的丑闻玷污了她原本完美无瑕的政绩。	艾林长是关于她那些关联系的丑闻闻，或者那么关注意义。	6.9661499082693865	semantic / word order	13	21	26	1.2380952380952381	1	False
+on busy days like this, i'm glad to have a few dishes i can whip up quickly.	像今天这样忙碌的日子，我很庆幸自己能简单做几道菜。	现在忙，我很快地方有几位相同的餐厅。	7.190156246395868	long sentence	17	25	18	0.72	1	False
+on the mahogany desk, there is a metal cup and a blue coaster.	在桃花心木的书桌上有著金属的杯子和蓝色杯垫。	书桌内完全是一杯的金香和一杯。	7.32287918736374	semantic / word order	13	22	15	0.6818181818181818	2	False
+there are too many push notifications, so i turned them off in the settings.	推送通知太多了，我在设定里关掉了。	因为有很多人都是通知书，所以我向他们带来了心。	7.379290285049447	semantic / word order	14	17	23	1.3529411764705883	1	False
+it's a personal pain.	切身之痛。	这是个人痛苦。	7.407407407407408	semantic / word order	4	5	7	1.4	1	False
+this braised pork is still too watery. cook it for another ten minutes to thicken the sauce, so the flavor sticks to the meat.	这锅卤肉还太稀，再煮十分钟收汁一下，味道才会巴在肉上。	这些牛肉组织太过，用另一分钟的速度，以及用来做一点的味道油味道的味道歉。	7.564798845874014	repetition	24	27	36	1.3333333333333333	3	False
+when using the escalator, please hold the handrail and stand within the yellow line.	在乘坐扶梯时，请握住扶手，并站在黄线内。	使用梯子的时候，请把球停在黄色的路上。	7.665307163436495	semantic / word order	14	20	19	0.95	1	False
+painters like picasso are rare.	像毕卡索这样的画家很少见。	痛苦就像被毕加索的一样。	7.8125	semantic / word order	5	13	12	0.9230769230769231	1	False
+he plans to take a short trip to hsinchu this weekend and visit the chenghuang temple night market along the way.	他计划周末去新竹小旅行，顺便逛城隍庙夜市。	他打算在这个周末旅行新时间，在美国森林里举行。	7.864520636737855	long sentence	21	21	23	1.0952380952380953	1	False
+it only takes 20 minutes to get to school by the newly opened subway.	坐新开的地铁上学只需要 20 分钟。	一路二十分钟路上学。	8.046415845249664	semantic / word order	14	16	10	0.625	1	False
+acids react chemically with metals.	酸会和金属物质起化学反应。	酸性的反应考不起来。	8.18252221407027	semantic / word order	5	13	10	0.7692307692307693	1	False
+the monthly fee for this subscription service is fixed, and it offers a one-month free trial.	此订阅服务的月费为固定金额，并提供免费试用一个月。	这项订购的费用期每月都修订一个月，而且给我们的裁判集一个月的方式。	8.245317151591609	long sentence	16	25	33	1.32	2	False
+going to the newly built greenland in shanghai is really fun!	去上海新建的绿地玩也特有劲！	上海盖的新简说格兰真的很有趣！	8.304884453781513	semantic / word order	11	14	15	1.0714285714285714	1	False
+in spring, the bamboo grove outside hsinchu city is especially green.	春天的时候，新竹城外的竹林特别翠绿。	春天在当时，皮上哥哥在是绿色的城市。	8.387799564270153	semantic / word order	11	18	18	1.0	1	False
+anyone who can recover the money he lost will receive a reward.	凡能将他遗失的钱寻回者可得到酬金。	能重复的任何人都能挑失的钱。	8.403336860033084	semantic / word order	12	17	14	0.8235294117647058	1	False
+my relationship with him is strictly professional.	我与他之间只有纯粹的工作关系。	我的关系他是职业人。	8.42508377213978	semantic / word order	7	15	10	0.6666666666666666	1	False
+nasa recently announced a new project.	NASA 最近公布了新的专案。	美国政府宣布了一个新的项目。	8.516483516483515	semantic / word order	6	14	14	1.0	1	False
+they are lining up for the bus.	他们排队等公车。	他们太想下巴士。	8.630952380952378	semantic / word order	7	8	8	1.0	1	False
+she studies at a university in hsinchu and has to ride through the hsinchu science park to get to class every day.	她在新竹念大学，每天都要骑车穿过竹科上课。	她对于上大学学的时候学业，不是骑上科学课。	8.80952380952381	long sentence	22	21	21	1.0	1	False
+"my name is park hae-soo. ""hae"" as in ""sea,"" and ""soo"" as in ""excellent."""	我叫朴海秀。大海的「海」，优秀的「秀」。	「我的名字是公园」「海的呢？」「是「最美的海的」也」「这么明白的。」	8.839115354607463	repetition	14	20	34	1.7	3	False
+using this as a bait?	用这个当诱饵啊？	把这个转空吗？	8.86134741370881	semantic / word order	5	8	7	0.875	1	False
+what a great speech!	好一场演说！	好的讲！	8.928571428571427	semantic / word order	4	6	4	0.6666666666666666	1	False
+"hsinchu is very windy, which is why it is nicknamed the ""windy city."""	新竹的风很大，因此有「风城」的美称。	「进度很有风，」是为什么被风称为「风》。」	9.011496205685807	semantic / word order	13	18	21	1.1666666666666667	1	False
+people over 65 can receive a pension from the government.	过65岁的人就可以从政府那里领退休金了。	65065年的人会跳到政府。	9.01478946643853	semantic / word order	10	20	14	0.7	2	False
+"mars has two small ""moons,"" phobos and deimos."	火星上有两个小「月亮」，分别是福波斯和戴摩斯。	火星有两个白星的卫星》是恐怖片，我对大卫。	9.023592974368508	semantic / word order	8	23	21	0.9130434782608695	1	False
+the sea is deep blue, and from afar it looks like a vast sheet of silk spread out.	海水蓝蓝的，远远看去像一大片丝绸铺开。	大海是蓝色的，而且从一丝路上看起来像丝丝丝丝亲的路。	9.029073735791588	repetition	18	19	26	1.368421052631579	3	False
+mr. johnson previously advocated banning alcohol on public transport in the capital, and some believe this initiative effectively reduced crime on trains and buses.	约翰逊先生以前还倡议禁止在首都公交上饮酒，有人认为这个倡议有效减少了火车和公车上的犯罪率。	Johnsonsons先生在首都知道精力量，并相信有效地开了火车和错误。	9.408264446536402	untranslated words	24	45	36	0.8	3	True
+today, robbers robbed another bank in broad daylight.	今天强盗大白天的就抢了另一家银行。	今天，知道怎么走向前进银行。	9.485592774099057	semantic / word order	8	17	14	0.8235294117647058	1	False
+mangroves absorb more carbon dioxide than any other trees on earth because they have large underground root structures.	红树林吸取二氧化碳比地球上其他树木都要多，因为它们具有很大的地下根部结构。	男人收收到了二氧化的器，因为地铁组成任何其他任何一棵大树。	9.541048902268514	long sentence	18	37	29	0.7837837837837838	2	False
+i am working on a project with peter.	我正在和彼特一起执行一个专案。	我和彼得一个项目工作。	9.567673790223532	semantic / word order	8	15	11	0.7333333333333333	1	False
+on the mahogany desk, there is a metal cup and a blue coaster.	红木书桌上有一个金属杯子和一个蓝色杯垫。	书桌内完全是一杯的金香和一杯。	9.746651032228264	semantic / word order	13	20	15	0.75	2	False
+tom always gets rowdy when he drinks tequila.	汤姆一喝龙舌兰酒就变得很吵。	汤姆在龙兰酒时总是几乎门。	9.850553785465028	semantic / word order	8	14	13	0.9285714285714286	1	False
+not a single taxi stopped.	甚至没有一辆计程车停下来。	一辆出租车停了。	9.975436681222709	semantic / word order	5	13	8	0.6153846153846154	1	False
+it's a pain felt firsthand.	切身之痛。	痛苦在指南方之感到。	10.0	semantic / word order	5	5	10	2.0	1	False
+the eggs from this farm have darker shells, and the yolks are exceptionally rich.	这家农场的草鸡蛋颜色偏深，蛋黄特别鲜美。	这个农场的鸡蛋贝全都是金钱的，而且非常有钱。	10.019082097822666	semantic / word order	14	20	22	1.1	1	False
+gently layer gold eyeshadow on the eyelids.	在眼皮上轻轻叠加金色眼影。	轻轻的眼睛在狗旁观察的眼睛上。	10.050578405698232	semantic / word order	7	13	15	1.1538461538461537	2	False
+many foreign tourists consider ximending one of the must-visit spots in taipei.	许多外国观光客都把西门町列为台北必访景点之一。	许多外国游客往担近，不怕难以参与北游。	10.132120635589695	semantic / word order	12	23	19	0.8260869565217391	1	False
+i went to the hsinchu science park during summer vacation and saw many high-tech companies.	我暑假去了新竹科技园区，见识了许多高科技公司。	在暑假的时候，我去世界公园看到了很多高的技术。	10.210803689064559	long sentence	15	23	23	1.0	1	False
+don't threaten me with a good time.	用这种好事来威胁我？我巴不得呢。	不要威胁我一点好时间。	10.33036061807663	semantic / word order	7	16	11	0.6875	1	False
+the yalu river is located on the china–north korea border and is an important boundary river between liaoning province in china and north korea.	鸭绿江位于中朝边界，是中国辽宁省与北韩之间的重要界河。	英国的河流位于中国、北方四边的美国国国和中国国国国的发音日期间，对附近的最重要的日期望。	10.53002898917684	repetition	24	27	44	1.6296296296296295	5	False
+i bought a handmade dried persimmon in hsinchu. it tastes sweet but not greasy.	我在新竹买了一块手工柿饼，味道甜而不腻。	我买了一个手吹干你的安装，但是却不甜美丽的饼干。	10.582906805744324	semantic / word order	14	20	24	1.2	1	False
+i had someone repair my bicycle.	我叫人把我的自行车修好了。	我让人修理我的脚踏车。	10.696082595484693	semantic / word order	6	13	11	0.8461538461538461	1	False
+please follow this road and turn right at the bank.	请沿着这条路走，在银行那里向右转。	请在这条路上向这条路。	10.844771888222803	semantic / word order	10	17	11	0.6470588235294118	2	False
+the entire frame is made of iron.	整个框架由铁金属制成。	整个架构是铁造成的。	10.959961408586587	semantic / word order	7	11	10	0.9090909090909091	1	False
+the subway runs underground.	地铁在地下通行。	地铁跑著地铁。	10.998107852412486	semantic / word order	4	8	7	0.875	2	False
+among the students there's a rumor that this teacher fails everyone on their exams.	学生中流传著一个传言，说这位老师会让所有学生考试不及格。	学生们中有一个不会在考试的老师上面。	11.000103790628355	semantic / word order	14	28	18	0.6428571428571429	1	False
+the probe will summarize mars' geology and past climate, and become the first spacecraft to collect and store martian rocks and regolith, paving the way for humans to explore the red planet.	该探测器会归纳火星的地质和过去的气候，并成为第一个收集和储存火星岩石和风化层的探测器，为人类探索这颗红色星球铺平道路。	探头位于剪星体、火星和大利亚的气候，而且成为第一个体、马尾巴，实行星和马主义的。	11.046657644920131	long sentence	32	59	40	0.6779661016949152	2	False
+a shepherd drove his snow-covered goat into an abandoned cave to take shelter from the blizzard.	一个牧羊人把他一身白雪的山羊赶进被遗弃的山洞躲避暴风雪。	她开的一个野雪被抛过一条暴风雪。	11.371311533643851	long sentence	16	28	16	0.5714285714285714	1	False
+the hsinchu science park has attracted many talents from other regions to work here.	新竹科学园区吸引了许多外地人才前来工作。	十分球科学公园由他们来自地区工作。	11.407267911723826	semantic / word order	14	20	17	0.85	1	False
+is it convenient to transfer between the subway and the light rail here?	在这里换乘地铁与轻轨方便吗？	地铁的路通行比较便吗？	11.713555122651828	semantic / word order	13	14	11	0.7857142857142857	1	False
+the custard buns are sold out today.	今天的奶黄包卖完了。	奶油制成今天是卖的。	11.851851851851851	semantic / word order	7	10	10	1.0	1	False
+jupiter is very huge.	木星非常巨大。	木星是很大的。	12.3015873015873	semantic / word order	4	7	7	1.0	1	False
+the flesh of this watermelon is too mushy.	这西瓜瓤儿太肉。	这件西瓜太有意思。	12.477496683721812	semantic / word order	8	8	9	1.125	1	False
+is it convenient to transfer between the subway and the light rail here?	这儿要换地铁和轻轨方便吗？	地铁的路通行比较便吗？	12.496665494494868	semantic / word order	13	13	11	0.8461538461538461	1	False
+this film attempts to break stereotypes and redefine what true masculinity is.	这部电影试图打破刻板印象，重新诠释何谓真正的男性特质。	这部电影尝试自己不是真正的理所。	12.508305845717016	semantic / word order	12	27	16	0.5925925925925926	1	False
+the first time he came to taipei, he specifically wanted to go shopping in ximending.	他第一次来台北，就指名要去西门町逛街。	第一次来北视的时候，他是想去买东西兰课的话，结果才去！	12.572370202455991	long sentence	15	19	27	1.4210526315789473	1	False
+website traffic has decreased.	网站流量下跌。	网站减少。	12.663885578069129	semantic / word order	4	7	5	0.7142857142857143	1	False
+which is bigger, the sun or the earth?	太阳和地球哪个更大？	太阳还是地球？	12.834320588763237	semantic / word order	8	10	7	0.7	1	False
+zelensky is a war hero.	泽伦斯基是战争英雄。	淡淡天空是英雄。	13.014407771875335	semantic / word order	5	10	8	0.8	1	False
+you need a password to log in again after logging out.	登出后重新登入需要密码。	你需要再绑在马桶里加出来一个密码。	13.375091120170632	semantic / word order	11	12	17	1.4166666666666667	1	False
+he is obsessed with baseball.	他对棒球着了迷。	他迷于棒球。	13.490810460691444	semantic / word order	5	8	6	0.75	1	False
+the bus finally stopped.	公车最终停了下来。	公交车终于停了。	13.500454752160074	semantic / word order	4	9	8	0.8888888888888888	1	False
+he sat quietly at his desk, flipping through the yellowed photo album.	他静静地坐在书桌前，翻阅著那本泛黄的相簿。	他安静地坐在桌子上，寄过黄色的影片。	13.516851568083204	semantic / word order	12	21	18	0.8571428571428571	1	False
+what should one do with germinating garlic bulbs?	蒜头发芽了怎么办?	摩托大蒜该怎么办？	13.955026455026454	semantic / word order	8	9	9	1.0	1	False
+you knew all this time, but you did nothing.	你一直都知道，却什么都没做。	你知道这一直都不知道。	14.201165949378336	semantic / word order	9	14	11	0.7857142857142857	2	False
+let's make a team of three.	我们三个一队。	我们做个队伍吧。	14.262406769936891	semantic / word order	6	7	8	1.1428571428571428	1	False
+the swimming pool is 25 feet long.	游泳池长度是 25 呎。	游泳池是二十五岁。	14.428253606321153	semantic / word order	7	10	9	0.9	1	False
+he'll get him killed.	他会害死他。	他会被他杀。	14.444444444444446	semantic / word order	4	6	6	1.0	1	False
+"where did everyone go? ""to the church."""	「人都去哪里了？」「教堂。」	“大家去哪儿了？”“到教堂。”	14.632618497352794	semantic / word order	7	14	15	1.0714285714285714	1	False
+because of the storm, they arrived a bit late.	因为暴风雨，他们晚了一步抵达。	因为风暴的关系，他们迟到了。	15.06043472685559	semantic / word order	9	15	14	0.9333333333333333	1	False
+have you already eaten a banana tart?	你已经吃过香蕉挞了吗？	你吃了香蕉吗？	15.06221349050426	semantic / word order	7	11	7	0.6363636363636364	1	False
+i suspect koreans must have trained their wrist strength to use those iron chopsticks so well.	我怀疑韩国人是练过腕力才用得好那种铁筷。	我怀疑韩韩国人都应该训练这些筷子的健康方法以多把这种水平。	15.064209339310667	long sentence	16	20	29	1.45	1	False
+a giraffe can kill a lion with a single kick.	长颈鹿一脚可以踢死狮子。	长颈鹿能把狮子杀倒。	15.074183976261127	semantic / word order	10	12	10	0.8333333333333334	1	False
+about 65% of american adults are obese, which is harmful to their health.	美国约 65% 成年人肥胖，这不利于对他们的健康。	美国人的讲程制度是肥胖的，那是使他们有害健康的健康。	15.251687191395261	semantic / word order	13	23	26	1.1304347826086956	2	False
+my loneliness is a snake.	我的寂寞是一条蛇。	我是蛇。	16.07843137254902	missing information	5	9	4	0.4444444444444444	1	False
+fundamentally, the formation of the twelve zodiac signs is related to animal worship.	从根本上说，十二生肖的形成，与动物崇拜有关。	精神看著十二生肖的表格是关系和动物的关系。	16.121801171474186	semantic / word order	13	22	21	0.9545454545454546	2	False
+he was almost hit by a car while crossing the street.	他过马路时差点被车撞。	他快过马路的时候撞了一辆车。	16.375725152852898	semantic / word order	11	11	14	1.2727272727272727	1	False
+this type of exercise can be practiced alone and does not require a coach's guidance.	这类运动可以单人练习，不需教练指导。	这种运动的有期间练习，而不是指导。	16.433334832595612	long sentence	15	18	17	0.9444444444444444	1	False
+the track and field meet was canceled due to rain.	田径运动会因天雨关系取消了。	田野站，然后因为下雨取消了。	16.472416472416473	semantic / word order	10	14	14	1.0	1	False
+it is very fun.	非常好玩。	非常有趣。	17.0	semantic / word order	4	5	5	1.0	1	False
+his words hurt marg.	他的话伤了玛格。	他的话使用简直受伤。	17.03101090873192	semantic / word order	4	8	10	1.25	1	False
+he drove from taipei to keelung in just forty minutes.	他从台北开车到基隆只花了四十分钟。	他开了在四十分钟的时候开车。	17.034432917163528	semantic / word order	10	17	14	0.8235294117647058	1	False
+can you eat on the plane?	飞机上可以吃东西吗？	你能在飞机上吃饭吗？	17.638888888888893	semantic / word order	6	10	10	1.0	1	False
+looks like he has completely lost his composure.	他看起来完全无法镇定。	看起来他完全同不同。	17.798596293662083	semantic / word order	8	11	10	0.9090909090909091	1	False
+once bitten by a snake, one is afraid of a well rope for ten years.	一朝被蛇咬，十年怕井绳。	一次被蛇咬了，一只怕绳子十年的绳子。	18.214160942491713	long sentence	15	12	18	1.5	2	False
+while the rest of us work hard, the robber barons eat with gilded utensils.	当我们其他人辛苦工作时，强盗贵族却用镀金餐具吃饭。	当我们辛苦工作的时候，强盗族的工作都会吃掉落主人。	18.517237593324545	semantic / word order	14	25	25	1.0	2	False
+can you see it clearly?	能看清吧？	你能看得清楚吗？	18.639053254437872	semantic / word order	5	5	8	1.6	1	False
+in this city, it's hard to get one.	在这个城市，很难打到的。	在这座城市，那很难得懂。	18.83838383838384	semantic / word order	8	12	12	1.0	1	False
+she is very good at tennis.	她很会打网球。	她擅长网球。	19.025078890549743	semantic / word order	6	7	6	0.8571428571428571	1	False
+exercising more is good for your health.	多运动有益健康。	运动的运动对你的健康有益。	19.215459681561377	semantic / word order	7	8	13	1.625	2	False
+it's time to feed the sheep.	是时候喂羊了。	是吃羊的时候了。	19.265518707482993	semantic / word order	6	7	8	1.1428571428571428	1	False
+jupiter is quite huge.	木星相当巨大。	木星真大。	19.266770670826826	semantic / word order	4	7	5	0.7142857142857143	1	False
+guatemala was once called the banana republic.	瓜地马拉曾经被称作香蕉共和国。	马拉吃了一次被称为共和国。	19.342542250084815	semantic / word order	7	15	13	0.8666666666666667	1	False
+dad takes the 7 a.m. subway to work.	爸爸乘早上7点的地铁去上班。	爸爸7点在地铁上班。	19.683435817689183	semantic / word order	8	14	10	0.7142857142857143	1	False
+some parts are hard to understand.	有的地方不能理解。	有些地方很难理解。	19.742063492063487	semantic / word order	6	9	9	1.0	1	False
+they tried to pry the lock open with an iron bar.	他们试图用一根铁棒撬开锁。	他们试图打开一条铁吧。	19.774029634952367	semantic / word order	11	13	11	0.8461538461538461	1	False
+the solar system has four gas giants: jupiter, saturn, uranus, and neptune.	太阳系有四个气态大行星：木星、土星、天王星和海王星。	太阳系统有四个于四星星的卫星，星星和海王星指一只指四星星指。	19.988230450242092	repetition	12	26	30	1.1538461538461537	3	False
+tanks don't have rearview mirrors.	坦克是没有后照镜的。	坦克没有后视镜。	20.16096829960351	semantic / word order	5	10	8	0.8	1	False
+my telescope can see jupiter and its six moons.	我的望远镜可以看到木星和它的六个卫星。	我的望远能看见木星、六卫星。	20.304704838222463	semantic / word order	9	19	14	0.7368421052631579	1	False
+kaohsiung is the largest port city in taiwan.	高雄是台湾的最大港口城市。	卡拉是台湾的港口。	20.599789420012986	semantic / word order	8	13	9	0.6923076923076923	1	False
+tom is on the toilet.	汤姆在马桶上。	汤姆在上厕所。	20.793650793650794	semantic / word order	5	7	7	1.0	1	False
+taipei's summers are extremely hot and humid!	台北的夏天非常闷热潮湿喔！	北北的夏天很热，又潮湿！	20.853678314246324	semantic / word order	7	13	12	0.9230769230769231	1	False
+his actions are neither illegal nor entirely ethical, falling somewhere in a gray area.	他的行为既不违法也不完全合乎道德，介于一种灰色地带之间。	他的行为既不合适，也完全完全是灰色的地方。	21.032202980664266	semantic / word order	14	28	21	0.75	2	False
+scientists can easily calculate the distances between planets.	科学家们可以很容易地计算出行星之间的距离。	科学家们可以随便走路。	21.247931537761588	semantic / word order	8	21	11	0.5238095238095238	1	False
+astronomy involves the study of stars and planets.	天文学涉及恒星和行星的研究。	天文学练上学习不破星和行星。	21.615884115884114	semantic / word order	8	14	14	1.0	1	False
+i like eating grilled lamb skewers.	我喜欢吃烤羊肉串。	我喜欢吃金枪味的男性。	21.92966097861923	semantic / word order	6	9	11	1.2222222222222223	1	False
+we are a team of three.	我们三个一队。	我们是三个团队。	21.953781512605044	semantic / word order	6	7	8	1.1428571428571428	1	False
+investigate first, then ask others.	先做调查，再问别人。	先仔细，然后问别人。	22.1031746031746	semantic / word order	5	10	10	1.0	1	False
+john is my bff.	约翰是我最好的朋友。	约翰是我的表示。	23.146202358990006	semantic / word order	4	10	8	0.8	1	False
+he can’t go on without tom.	他没有汤姆进行不了。	没有汤姆，他就不能去。	23.253162418541446	semantic / word order	6	10	11	1.1	1	False
+eloquence is silver, silence is golden.	雄辩如银，沉默如金。	精彩的是银，沉默是金。	23.43073970549758	semantic / word order	6	10	11	1.1	1	False
+tom likes girls with blonde hair.	汤姆喜欢黄头发的女生。	汤姆喜欢用金发头发。	23.530326669259853	semantic / word order	6	11	10	0.9090909090909091	1	False
+when foreign friends see century eggs for the first time, they all think they are spoiled eggs.	外国朋友第一次看到皮蛋时，都以为是坏掉的蛋。	外国朋友们第一次看到一世纪，所以他们觉得被解决的鸡蛋。	23.55152098353069	long sentence	17	22	27	1.2272727272727273	1	False
+i have a few apples.	我有几颗苹果。	我有一些苹果。	23.571428571428573	semantic / word order	5	7	7	1.0	1	False
+what time will you go out?	几点出门？	你什么时候要出门？	23.993779729235275	semantic / word order	6	5	9	1.8	1	False
+when foreign friends see century eggs for the first time, they all think they are spoiled eggs.	外国朋友第一次看到皮蛋，都以为是坏掉的蛋。	外国朋友们第一次看到一世纪，所以他们觉得被解决的鸡蛋。	24.446067633030474	long sentence	17	21	27	1.2857142857142858	1	False
+studying how the earth was formed is a very interesting thing.	学习地球的形成过程是很有趣的一件事。	学习地球是一件很有趣的东西。	25.56416328113299	semantic / word order	11	18	14	0.7777777777777778	1	False
+they stared at her swimsuit in surprise.	他们惊讶地盯著她的泳装看。	他们惊讶地游西装置。	25.600936877022317	semantic / word order	7	13	10	0.7692307692307693	1	False
+these fabrics are made of pure wool.	这些布是全羊毛的。	这些Faceba是用羊毛的。	25.63583963769235	untranslated words	7	9	14	1.5555555555555556	1	True
+there is a watermelon on the table in the hotel room.	旅馆房间里的桌上有个西瓜。	酒店房里有个西瓜。	26.087019253353734	semantic / word order	11	13	9	0.6923076923076923	1	False
+an all-female newsroom in india has attracted international attention this year. its staff is made up of marginalized groups from the country, including dalits.	印度一家全女性新闻编辑室今年引起了国际社会的关注，该编辑室的员工由本国边缘群体构成，其中包括达利特人。	印度一家程度新闻编辑室今年引起了国际规模式的「进行程序员，该把整个国家庭的调查和海道。」	26.190696294060018	long sentence	24	51	44	0.8627450980392157	1	False
+many people ask why there is no cat among the twelve zodiac animals.	很多人都会问，生肖的十二种动物里为什么没有猫呢？	很多人问了为什么生肖的十二生肖里没有猫。	26.237370920993623	semantic / word order	13	24	20	0.8333333333333334	2	False
+the colorless green thought sleeps angrily.	无色的绿色意念愤怒地沉睡著。	无色的绿色觉得愤怒。	26.484288223288523	semantic / word order	6	14	10	0.7142857142857143	1	False
+tom was born with leadership ability.	汤姆天生具有领导能力。	汤姆出生了领导能力的能力。	27.013391741570665	semantic / word order	6	11	13	1.1818181818181819	2	False
+elephants are heavier than hippos, aren't they?	大象比河马重，不是吗 ?	大象比坐船，不是吗？	27.124987139971086	semantic / word order	7	11	10	0.9090909090909091	1	False
+our solar system has eight major planets: mercury, venus, earth, mars, jupiter, saturn, uranus, and neptune.	我们的太阳系有八大行星：水星、金星、地球、火星、木星、土星、天王星和海王星。	我们的太阳系有八大行星，星星，星星星，星星星星，星星星星星星星星星都是一片山王。	27.40975640273038	repetition	16	38	40	1.0526315789473684	14	False
+what are the characteristics of this new type of urban life?	这种新型的城市生活有什么特点？	这种新型的特点是什么？	28.027330058886076	semantic / word order	11	15	11	0.7333333333333333	1	False
+pass me the ball!	把球传给我！	把球递给我！	28.055555555555557	semantic / word order	4	6	6	1.0	1	False
+in summer, i go to the swimming pool every day.	夏天的时候，我每天都去游泳池。	我每天去游泳池。	28.399754032716174	semantic / word order	10	15	8	0.5333333333333333	1	False
+he studied all night yesterday.	他昨天念了一整晚的书。	他昨天读了一整夜的书。	29.19191919191919	semantic / word order	5	11	11	1.0	1	False
+i like this color too.	我也喜欢这颜色。	我喜欢这个颜色。	29.66269841269841	semantic / word order	5	8	8	1.0	1	False
+hello, teacher.	老师好。	你好，老师。	30.0925925925926	semantic / word order	2	4	6	1.5	1	False
+i collect silver spoons.	我收集银勺子。	我收集银汤匙。	31.071428571428573	semantic / word order	4	7	7	1.0	1	False
+i don't like working in customer service.	我不喜欢客服业。	我不喜欢在客服工作。	31.200055402520622	semantic / word order	7	8	10	1.25	1	False
+there were many japanese holdouts in indonesia.	印度尼西亚有许多残留日本兵。	印度尼西亚有很多俄罗尼亚人。	31.220261220261218	semantic / word order	7	14	14	1.0	1	False
+seen from the sky, this river looks like a giant snake.	从天上看下来，这条河像一条巨蛇。	从天上看到，这条河长得一条巨的蛇。	31.63679558971881	semantic / word order	11	16	17	1.0625	1	False
+it is illegal for bicycles to ride on the right side of cars.	自行车在汽车的右侧行驶是不合法的。	自行车在汽车旁边是违法的。	31.8462895168169	semantic / word order	13	17	13	0.7647058823529411	1	False
+hercules has strong muscles.	海格力斯有强健的肌肉。	海格力有强健的肉。	32.57744845760016	semantic / word order	4	11	9	0.8181818181818182	1	False
+i didn’t mean to make anyone uncomfortable.	我没想让人感到不适。	我没想让人难受。	32.788058353382866	semantic / word order	7	10	8	0.8	1	False
+he ate a banana and an apple.	他吃了香蕉和苹果。	他吃了一个香蕉和一个苹果。	33.086598108967394	semantic / word order	7	9	13	1.4444444444444444	2	False
+a blizzard was blowing that day, and the snow was falling heavily.	这天刮着暴风雪，雪下得很大。	一条暴风雪，风下得很大。	33.92751300767096	semantic / word order	12	14	12	0.8571428571428571	1	False
+please let us play tennis this afternoon.	今天下午让我们打网球吧。	请让我们今天下午打网球。	34.40235690235691	semantic / word order	7	12	12	1.0	1	False
+the investigation has been launched.	已展开调查。	调查开调查。	35.0	semantic / word order	5	6	6	1.0	2	False
+the reason there is no cat among the twelve zodiac animals is simple.	十二生肖里没有猫的原因很简单。	十二生肖里的原因没有猫。	35.089224718751375	semantic / word order	13	15	12	0.8	1	False
+she lives by the sea, yet she still can't swim.	她住海边，可还是不会游泳。	她住在海边，还不会游泳。	35.67865462680959	semantic / word order	10	13	12	0.9230769230769231	1	False
+the color of gold is very similar to brass.	金的颜色和黄铜很相似。	金的颜色很相似。	35.911248804098996	semantic / word order	9	11	8	0.7272727272727273	1	False
+our journey went smoothly until we ran into a blizzard.	我们路上一帆风顺，直到遇上暴风雪。	我们的旅行一直跑到遇上暴风雪。	35.97603799309771	semantic / word order	10	17	15	0.8823529411764706	1	False
+the zodiac culture is deeply rooted in people's daily life and linguistic culture.	生肖文化深深植根于人们的日常生活和语言文化中。	生肖的文化深深深日常生活和语言的日常生活。	36.602640919114144	semantic / word order	13	23	21	0.9130434782608695	2	False
+mars has two natural satellites.	火星有两个天然卫星。	火星有两张自然卫星。	37.53968253968254	semantic / word order	5	10	10	1.0	1	False
+we want red wine.	我们想要红酒。	我们要红酒。	37.54033685174776	semantic / word order	4	7	6	0.8571428571428571	1	False
+the leaves have turned yellow.	树叶变黄了。	叶子变黄了。	37.77777777777778	semantic / word order	5	6	6	1.0	1	False
+press this red button in case of an accident.	发生意外的话按这个红按钮。	按这个按钮发生意外的按钮。	37.97461797461798	semantic / word order	9	13	13	1.0	2	False
+excuse me, i need to ask a few things.	不好意思，我要问一些事情。	不好意思，我需要问几件事。	38.001489251489254	semantic / word order	9	13	13	1.0	1	False
+we are looking for supporters.	我们正在寻找支持者。	我们在找支持者。	38.199642438070846	semantic / word order	5	10	8	0.8	1	False
+let's go swimming together this afternoon.	下午一起去游泳吧。	今天下午我们一起去游泳。	38.206749874881965	semantic / word order	6	9	12	1.3333333333333333	1	False
+everyone started speaking berber, and i couldn't understand a single word.	所有人都开始讲柏柏语，我一个字也听不懂。	大家都开始说柏柏柏语，我一点也听不懂。	38.27805112208416	semantic / word order	11	20	19	0.95	2	False
+i asked tom and mary why they haven't gotten married.	我问汤姆和玛莉为什么一直不结婚。	我问汤姆和玛丽为什么还没结婚。	38.31444983423978	semantic / word order	10	16	15	0.9375	1	False
+now i am starting to issue copper medals.	现在我开始发铜牌。	现在我开始跟铜。	38.3827918268137	semantic / word order	8	9	8	0.8888888888888888	1	False
+jiang feng's servant hired the twelve zodiac animals to kill jiang feng. they ambushed jiang feng and his wife, yue nu.	江枫的仆人雇了十二生肖杀江枫，他们伏击了江枫和江枫的妻子月奴。	江枫的人雇了十二生肖杀了江枫的动物，他们解了江枫的妻子。	38.67227804960386	repetition	21	31	28	0.9032258064516129	3	False
+many people ask why there is no cat among the twelve zodiac animals.	很多人都会问，为什么生肖的十二种动物里没有猫呢？	很多人问了为什么生肖的十二生肖里没有猫。	38.75017148697674	semantic / word order	13	24	20	0.8333333333333334	2	False
+i don't know if the computer is good or not.	不知道电脑好不好。	我不知道电脑是不是好。	39.168593828840514	semantic / word order	10	9	11	1.2222222222222223	1	False
+emmet is very interested in soccer, but he doesn't know how to play it.	埃梅特对足球很有兴趣，只是不知道怎么玩。	里面对足球很感兴趣，但他不知道怎么玩。	39.40420589008171	semantic / word order	14	20	19	0.95	1	False
+the color of the leaves is so beautiful.	树叶的颜色好美。	树叶的颜色真漂亮。	39.904947674778626	semantic / word order	8	8	9	1.125	1	False
+horse, lion, dog, sheep: these are animals.	马、狮、犬、羊：这些是动物。	马、狮子、狮子、羊，这些是动物。	39.92607100162502	semantic / word order	7	14	16	1.1428571428571428	2	False
+there is no money left in my bank account.	我的银行账户里没留下钱。	我的银行账户没钱了。	40.47350745487289	semantic / word order	9	12	10	0.8333333333333334	1	False
+i have to ride my bicycle back to the apartment during the blizzard.	暴风雪的时候，我要骑自行车回公寓。	暴风雪的时候，我必须骑脚踏车。	41.10303567049722	semantic / word order	13	17	15	0.8823529411764706	1	False
+just started taking a shower.	刚开始洗澡。	刚开始洗个澡。	42.108612395497644	semantic / word order	5	6	7	1.1666666666666667	1	False
+without water, no one can survive on earth.	如果没有了水，没有人能够在地球上生存。	没有水，没有人能够存在地球上。	42.161532695183986	semantic / word order	8	19	15	0.7894736842105263	2	False
+can you see it clearly?	你能看清楚吗？	你能看得清楚吗？	43.23387961659629	semantic / word order	5	7	8	1.1428571428571428	1	False
+jupiter is the largest giant planet in the solar system.	木星是太阳系里最大大行星。	木星是太阳系中最大的行星。	43.576469826469825	semantic / word order	10	13	13	1.0	1	False
+do you have cold milk?	你们有冷牛奶吗？	你冷牛奶吗？	44.148814428270626	semantic / word order	5	8	6	0.75	1	False
+she said that if i give her red roses, she will dance with me.	她说，若我送她红玫瑰，她将与我跳舞。	她说，如果我给她红玫瑰，她将和我跳舞。	44.154709922977474	semantic / word order	14	18	19	1.0555555555555556	1	False
+viking 1 and 2 became the first spacecraft to successfully land on the surface of mars.	维京1号和2号成为了最先在火星表面成功著陆的空间探测器。	维京1号和2号成为了最先从火星表演出。	44.333536066797166	long sentence	16	28	19	0.6785714285714286	1	False
+i went to the public swimming pool to apply for a lifeguard position.	我去了公共游泳池应征当救生员。	我去了公共游泳池板上的职位。	44.73972915942808	semantic / word order	13	15	14	0.9333333333333333	1	False
+time flies like an arrow, and fruit flies like bananas.	光阴飞似箭，水果飞似蕉。	光阴飞得箭，水果飞似乎。	44.93145743145744	semantic / word order	10	12	12	1.0	1	False
+we are looking for supporters.	我们寻找支持者。	我们在找支持者。	45.654761904761905	semantic / word order	5	8	8	1.0	1	False
+have you eaten banana pie?	你吃过香蕉派吗？	你吃了香蕉派吗？	45.654761904761905	semantic / word order	5	8	8	1.0	1	False
+it's too cold to swim in the sea in this weather.	这天气在海里游泳太冷了。	在这天气中游泳太冷了。	45.83884989775353	semantic / word order	11	12	11	0.9166666666666666	1	False
+you are taking this matter too seriously.	你对这件事太过重视了。	你对这件事太严重了。	45.85876448660487	semantic / word order	7	11	10	0.9090909090909091	1	False
+during the blizzard, i have to ride my bicycle back to the apartment.	暴风雪的时候，我要骑自行车回公寓。	暴风雪的时候，我必须骑车回到公寓。	47.16718738777563	semantic / word order	13	17	17	1.0	1	False
+the baseball season has started.	棒球赛季开始了。	棒球季开始了。	47.17807737691748	semantic / word order	5	8	7	0.875	1	False
+their cows are all very fat.	他们的牛都很肥。	他们的牛奶都很肥。	47.31585031815279	semantic / word order	6	8	9	1.125	1	False
+"can you take me to the store? ""what about your bicycle?"" ""it was stolen."""	「你能带我去商店吗？」「你的自行车呢？」「被人偷走了。」	「你能带我去商店吗？」「被偷了。」	47.842174509369585	semantic / word order	14	28	17	0.6071428571428571	1	False
+perhaps my grandson will be the first person to land on mars.	可能我的孙子会是登陆火星的第一人。	也许我的孙子会是登上火星的第一个人。	48.480051798615996	semantic / word order	12	17	18	1.0588235294117647	1	False
+a tsunami hit japan.	海啸袭击日本。	海豚袭击日本。	49.28571428571429	semantic / word order	4	7	7	1.0	1	False
+she took the subway in ginza.	她在银座搭乘了地铁。	她在银座搭了地铁。	49.477358913609194	semantic / word order	6	10	9	0.9	1	False
+the swimming pool of this hotel is on the rooftop.	这个酒店的游泳池在楼顶。	这家酒店的游泳池在顶上。	49.73244348244348	semantic / word order	10	12	12	1.0	1	False
+swimming in the sea does not mean you own the ocean.	在海里游泳并不意味著就拥有大海。	海里游泳并不意味著你自己的海。	51.24091829686355	semantic / word order	11	16	15	0.9375	1	False
+you are a banana.	你是个香蕉人。	你是个香蕉。	51.38592038471814	semantic / word order	4	7	6	0.8571428571428571	1	False
+red is very pretty, but it still can't beat blue.	红色很漂亮，但还比不过蓝色。	红色很漂亮，但还是不会蓝色的。	51.794676750757354	semantic / word order	10	14	15	1.0714285714285714	1	False
+the students admire her leadership skills.	学生们佩服她的领导能力。	学生们欣赏了她的领导能力。	53.34590148324732	semantic / word order	6	12	13	1.0833333333333333	1	False
+i also bought fruits on my way home. what do you want to eat? there are bananas, peaches, and apples.	我在回家的路上也买了水果。你想吃什么？有香蕉、桃子、苹果。	我在回家的路上也买了水果。你要吃什么？要吃什么，有苹果。	53.6261477952267	long sentence	20	29	28	0.9655172413793104	2	False
+in all the gardens in my city, stepping on the flower beds is illegal.	在我的城市的所有花园里，践踏花坛是违法的。	在我的城市的所有花园里，在花朵罪行为是非法的。	56.24057783854144	semantic / word order	14	21	23	1.0952380952380953	1	False
+they will do it as soon as possible.	他们会尽快。	他们会尽快去做。	56.27370324989789	semantic / word order	8	6	8	1.3333333333333333	1	False
+in olympic competitions, the gold medal represents first place, the silver medal represents second place, and the bronze medal represents third place.	在奥运比赛中，金牌代表第一名，银牌代表第二名，铜牌代表第三名。	在奥运会的竞赛中，金代表第一名，金代表第二名，银牌代表第三名。	56.56577372558091	repetition	22	31	31	1.0	3	False
+i have a lot of cash now.	现在我有很多现金。	我现在有很多现金。	57.857142857142854	semantic / word order	7	9	9	1.0	1	False
+i am drinking apple juice.	我喝苹果汁。	我在喝苹果汁。	58.91790473273089	semantic / word order	5	6	7	1.1666666666666667	1	False
+i am from taipei.	我来自台北。	我来自台北.	59.166666666666664	semantic / word order	4	6	6	1.0	1	False
+the day after tomorrow, i plan to go to the baseball stadium to watch a baseball game.	我后天打算去棒球场看一场棒球比赛。	我后天打算去棒球场看棒球赛。	59.480677132188674	long sentence	17	17	14	0.8235294117647058	2	False
+compared to baseball, i prefer soccer.	相比棒球，我更喜欢足球。	和棒球比起来，我更喜欢足球。	59.665559130416234	semantic / word order	6	12	14	1.1666666666666667	1	False
+she never wears green clothes.	她从来不穿绿色的衣服。	她从来没穿绿色的衣服。	60.627705627705616	semantic / word order	5	11	11	1.0	1	False
+tom wants mary to leave right away.	汤姆想要玛丽马上离开。	汤姆想让玛丽马上离开。	60.627705627705616	semantic / word order	7	11	11	1.0	1	False
+is mayonnaise a musical instrument?	蛋黄酱是一种乐器吗？	蛋黄酱是一种音乐器吗？	60.874173117456735	semantic / word order	5	10	11	1.1	1	False
+the number of vehicles driving in the city has increased.	在城市里行驶的车辆数量增加了。	城市里的车辆数量增加了。	60.97196886075354	semantic / word order	10	15	12	0.8	1	False
+planets orbit around the sun.	行星绕著太阳转。	行星绕著太阳。	63.90588459237505	semantic / word order	5	8	7	0.875	1	False
+in olympic competitions, the gold medal represents first place, the silver medal represents second place, and the bronze medal represents third place.	在奥运会的竞赛中，金牌代表第一名，银牌代表第二名，铜牌是第三名。	在奥运会的竞赛中，金代表第一名，金代表第二名，银牌代表第三名。	64.31492392611435	repetition	22	32	31	0.96875	3	False
+there are many tall buildings in the city center.	城市中心有很多高高的建筑。	城市中心有很多高高楼。	64.62119884625044	semantic / word order	9	13	11	0.8461538461538461	1	False
+i don't remember if there's anything in the box.	我不记得箱子里有没有东西。	我不记得箱子里有东西。	66.25733495634381	semantic / word order	9	13	11	0.8461538461538461	1	False
+many moons orbit saturn.	许多卫星绕著土星运行。	许多卫星绕著土星。	67.96762956160171	semantic / word order	4	11	9	0.8181818181818182	1	False
+wear woolen clothes in winter.	冬天穿羊毛衣。	冬天穿羊毛衣衣服。	69.49064590219905	semantic / word order	5	7	9	1.2857142857142858	1	False
+do you know why the sky looks so blue?	你知道为什么天看起来这么蓝吗？	你知道为什么天看起来那么蓝吗？	71.19713619713619	semantic / word order	9	15	15	1.0	1	False
+this tree is evergreen all year round.	这树全年常绿。	这棵树全年常绿。	72.45267603896906	semantic / word order	7	7	8	1.1428571428571428	1	False
+we can see the city from here.	我们从这里看到城市。	我们能从这里看到城市。	74.98057555751754	semantic / word order	7	10	11	1.1	1	False
+fresh fruits are good for your health.	新鲜的水果对你的健康有益。	新鲜水果对你的健康有益。	76.05085461795092	semantic / word order	7	13	12	0.9230769230769231	1	False
+my mother bought several apples at the fruit store.	我母亲在水果店买了好几个苹果。	我妈妈在水果店买了好几个苹果。	76.64807414807414	semantic / word order	9	15	15	1.0	1	False
+there might be life on jupiter's moons.	木星的卫星上可能有生命存在。	木星的卫星上可能有生命。	77.23559619120655	semantic / word order	7	14	12	0.8571428571428571	1	False
+oranges contain a large amount of vitamin c.	柳丁含有大量的维生素 C。	橙子含有大量的维生素C。	78.22631072631071	semantic / word order	8	12	12	1.0	1	False
+"mars is the ""red planet."""	火星是「红色的行星」。	火星是「红色的行星。」	78.47883597883597	semantic / word order	5	11	11	1.0	1	False
+how much stuff is there?	那里有多少东西？	这里有多少东西？	79.70238095238096	semantic / word order	5	8	8	1.0	1	False
+what color is this fish?	这条鱼是什么颜色？	这条鱼是什么颜色的？	82.6093801436548	semantic / word order	5	9	10	1.1111111111111112	1	False
+how much is the rent for one month?	一个月的租金多少？	一个月的租金多少钱？	82.6093801436548	semantic / word order	8	9	10	1.1111111111111112	1	False
+sammy spends most of the time crying in despair.	萨米大部分时间都在绝望地哭泣。	萨米大部分时间都在绝望地哭了。	84.8024198024198	semantic / word order	9	15	15	1.0	1	False
+mercury is the smallest of the eight major planets in the solar system.	水星是太阳系八大行星中最小的。	水星是太阳系八大行星中最小的主要。	90.03933836113382	semantic / word order	13	15	17	1.1333333333333333	1	False
+the colors of the american flag are red, white, and blue.	美国国旗的颜色是红白蓝。	美国国国旗的颜色是红白蓝。	91.71670955196069	semantic / word order	11	12	13	1.0833333333333333	2	False
+mom doesn't blame you.	妈不怪你。	妈妈不怪你。	92.44791666666666	semantic / word order	4	5	6	1.2	1	False
+the value of a coin depends on the weight of the metal used.	钱币的价值取决于所使用的金属的重量。	硬币的价值取决于所使用的金属的重量。	93.46837666690608	semantic / word order	13	18	18	1.0	1	False
+one minute has 60 seconds.	一分钟有 60 秒。	一分钟有60秒。	100.0	semantic / word order	5	8	8	1.0	1	False
+no one will listen.	没人会听的。	没人会听的。	100.0	semantic / word order	4	6	6	1.0	1	False
+there's a problem under the christmas tree.	圣诞树下有问题。	圣诞树下有问题。	100.0	semantic / word order	7	8	8	1.0	1	False
+we might be late for school.	我们可能会上学迟到。	我们可能会上学迟到。	100.0	semantic / word order	6	10	10	1.0	1	False
+tom noticed a drunk man lying on the street.	汤姆注意到街上躺著一个醉汉。	汤姆注意到街上躺著一个醉汉。	100.0	semantic / word order	9	14	14	1.0	1	False
+we'd rather eat snails tomorrow.	我们宁愿明天吃蜗牛。	我们宁愿明天吃蜗牛。	100.0	semantic / word order	5	10	10	1.0	1	False
+the cows behind my house eat only tulips.	我家后面那些牛只吃郁金香。	我家后面那些牛只吃郁金香。	100.0	semantic / word order	8	13	13	1.0	1	False
+i have a female cow.	我有一头母牛。	我有一头母牛。	100.0	semantic / word order	5	7	7	1.0	1	False
+i've never seen such a big watermelon!	我从没见过那么大的西瓜！	我从没见过那么大的西瓜！	100.0	semantic / word order	7	12	12	1.0	1	False
+some of the apples in the box are rotten.	盒子里的一些苹果烂了。	盒子里的一些苹果烂了。	100.0	semantic / word order	9	11	11	1.0	1	False
+do you like drinking red wine?	你喜欢喝红酒吗？	你喜欢喝红酒吗？	100.0	semantic / word order	6	8	8	1.0	1	False
+can you tell me the difference between black tea and green tea?	你能告诉我红茶和绿茶的区别吗？	你能告诉我红茶和绿茶的区别吗？	100.0	semantic / word order	12	15	15	1.0	1	False
+kale is called a superfood.	羽衣甘蓝被称为超级食物。	羽衣甘蓝被称为超级食物。	100.0	semantic / word order	5	12	12	1.0	1	False
+that is saturn.	那是土星。	那是土星。	100.0	semantic / word order	3	5	5	1.0	1	False
+the earth is a planet.	地球是一个行星。	地球是一个行星。	100.0	semantic / word order	5	8	8	1.0	1	False
+people in the past thought the earth was flat.	以前的人以为地球是平的。	以前的人以为地球是平的。	100.0	semantic / word order	9	12	12	1.0	1	False
+earth, mars, and jupiter are planets.	地球、火星和木星是行星。	地球、火星和木星是行星。	100.0	semantic / word order	6	12	12	1.0	1	False
+the snake tempted eve.	蛇诱惑了夏娃。	蛇诱惑了夏娃。	100.0	semantic / word order	4	7	7	1.0	1	False
+tom does not want a banana.	汤姆不想要香蕉。	汤姆不想要香蕉。	100.0	semantic / word order	6	8	8	1.0	1	False
+cats do not eat bananas.	猫不吃香蕉。	猫不吃香蕉。	100.0	semantic / word order	5	6	6	1.0	1	False
+how much are these bananas?	这些香蕉多少钱？	这些香蕉多少钱？	100.0	semantic / word order	5	8	8	1.0	1	False
+you must start right away.	你必须马上开始。	你必须马上开始。	100.0	semantic / word order	5	8	8	1.0	1	False
+the moon is not a planet, but a satellite of the earth.	月球不是一颗行星，而是地球的一颗卫星。	月球不是一颗行星，而是地球的一颗卫星。	100.0	semantic / word order	12	19	19	1.0	2	False
+i consider fruits to be the healthiest food.	我将水果视为最健康的食物。	我将水果视为最健康的食物。	100.0	semantic / word order	8	13	13	1.0	1	False
+i like to eat fruit.	我喜欢吃水果。	我喜欢吃水果。	100.0	semantic / word order	5	7	7	1.0	1	False
+tom is wearing a yellow shirt with a blue tie.	汤姆穿著一件黄色衬衫，系著一条蓝色领带。	汤姆穿著一件黄色衬衫，系著一条蓝色领带。	100.0	semantic / word order	10	20	20	1.0	2	False
+tom cat is helping.	汤姆猫在帮忙。	汤姆猫在帮忙。	100.0	semantic / word order	4	7	7	1.0	1	False
+the french were defeated at the battle of waterloo.	法国人在滑铁卢之役吃了败仗。	法国人在滑铁卢之役吃了败仗。	100.0	semantic / word order	9	14	14	1.0	1	False
+sami is sitting by the swimming pool.	萨米坐在游泳池旁边。	萨米坐在游泳池旁边。	100.0	semantic / word order	7	10	10	1.0	1	False
+you have the right to use the hotel's swimming pool.	你有权使用旅馆的游泳池。	你有权使用旅馆的游泳池。	100.0	semantic / word order	10	12	12	1.0	1	False
+sometimes i play tennis with her.	有时我会跟她打网球。	有时我会跟她打网球。	100.0	semantic / word order	6	10	10	1.0	1	False
+there is a soccer match tomorrow.	明天有一场足球比赛。	明天有一场足球比赛。	100.0	semantic / word order	6	10	10	1.0	1	False
+i'm very interested in soccer.	我对足球很感兴趣。	我对足球很感兴趣。	100.0	semantic / word order	5	9	9	1.0	1	False
+our soccer team defeated all the other teams in the city.	我们的足球队打败了市里所有其他队。	我们的足球队打败了市里所有其他队。	100.0	semantic / word order	11	17	17	1.0	1	False
+is it far from here to the bank?	这里离银行远吗？	这里离银行远吗？	100.0	semantic / word order	8	8	8	1.0	1	False
+this city was destroyed in the war.	这座城市在战争中被摧毁。	这座城市在战争中被摧毁。	100.0	semantic / word order	7	12	12	1.0	1	False
+the boy denied stealing the bicycle.	那个男孩否认偷了自行车。	那个男孩否认偷了自行车。	100.0	semantic / word order	6	12	12	1.0	1	False
+tom still can't swim.	汤姆还不会游泳。	汤姆还不会游泳。	100.0	semantic / word order	4	8	8	1.0	1	False
+the guy swimming in the river is my friend.	在河里游泳的家伙是我朋友。	在河里游泳的家伙是我朋友。	100.0	semantic / word order	9	13	13	1.0	1	False
+many people swim here in the summer.	许多人夏天在这里游泳。	许多人夏天在这里游泳。	100.0	semantic / word order	7	11	11	1.0	1	False

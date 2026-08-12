@@ -1,0 +1,26 @@
+# Conda environment for the NLP Final Project (Option 1: EN->ZH Neural Machine Translation)
+# Recreate with:  conda env create -f environment.yml
+# Update after changes:  conda env update -f environment.yml --prune
+name: nlp_project
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # PyTorch (Apple Silicon build includes MPS acceleration)
+      - torch>=2.4
+      # Subword tokenization (BPE training for the English side)
+      - tokenizers>=0.19
+      # BLEU evaluation (character-level tokenization for Chinese)
+      - sacrebleu>=2.4
+      # Data exploration / visualization
+      - matplotlib>=3.8
+      - pandas>=2.0
+      - numpy>=1.26
+      # Inference application
+      - gradio>=4.0
+      # CLI niceties
+      - rich>=13.0
+      - tqdm>=4.66
